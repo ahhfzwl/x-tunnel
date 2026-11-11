@@ -1,18 +1,18 @@
 若CF域名SSL为完全则服务器执行：
 ```
-x-tunnel -l wss://:443
+x-tunnel -l wss://:443/x
 ```
 若CF域名SSL为灵活则服务器执行：
 ```
-x-tunnel -l ws://80
+x-tunnel -l ws://:80/x
 ```
 非标端口CF回源规则要重写端口。
 
 客户端命令：
 ```
-x-tunnel -l socks5://:1080 -f wss://x-tunnel.dynv6.net -ip 162.159.38.255
+x-tunnel -l socks5://:30000 -f wss://x-tunnel.net/x -ip 162.159.38.255
 ```
 测试延迟：
 ```
-curl -x socks5h://127.0.0.1:1080 speed.cloudflare.com/cdn-cgi/trace -w time=%{time_total}
+curl -x socks5h://127.0.0.1:30000 speed.cloudflare.com/cdn-cgi/trace -w time=%{time_total}
 ```
