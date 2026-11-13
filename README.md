@@ -1,10 +1,10 @@
-若CF域名SSL为完全则服务器执行：
-```
-x-tunnel -l wss://:443/x
-```
 若CF域名SSL为灵活则服务器执行：
 ```
-x-tunnel -l ws://:80/x
+x-tunnel -l ws://:30000/x-tunnel
+```
+若CF域名SSL为完全则服务器执行：
+```
+x-tunnel -l wss://:30000/x-tunnel
 ```
 非标端口CF回源规则要重写端口。
 
