@@ -1,5 +1,4 @@
 [Unit]
-Description=sing-box
 After=network.target
 
 [Service]
