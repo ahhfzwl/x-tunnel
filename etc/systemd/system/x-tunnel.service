@@ -1,0 +1,11 @@
+[Unit]
+Description=sing-box
+After=network.target
+
+[Service]
+ExecStart=x-tunnel -l socks5://0.0.0.0:30000,http://0.0.0.0:30001 -f wss://kix.wesh.eu.org/x-tunnel -ip 127.0.0.1:443
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
