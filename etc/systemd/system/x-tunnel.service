@@ -2,7 +2,7 @@
 After=network.target
 
 [Service]
-ExecStart=/usr/local/bin/x-tunnel -l socks5://0.0.0.0:30000,http://0.0.0.0:30001 -f wss://kix.wesh.eu.org/x-tunnel -ip 127.0.0.1:443
+ExecStart=/usr/local/bin/x-tunnel -l socks5://0.0.0.0:30000,http://0.0.0.0:30001 -f wss://wesh.eu.org/x-tunnel -ip 127.0.0.1:443
 Restart=on-failure
 RestartSec=5
 
