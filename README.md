@@ -10,7 +10,7 @@ x-tunnel -l wss://:30000/x-tunnel
 
 客户端命令：
 ```
-x-tunnel -l socks5://:30000 -f wss://x-tunnel.net/x -ip 162.159.38.255
+x-tunnel -l socks5://:30000,http://30001 -f wss://x-tunnel.net/x -ip 162.159.38.255
 ```
 测试延迟：
 ```
